@@ -4,7 +4,11 @@ This task measures time-resolved input recovery across different rounds. Trackin
 
 ## Derivation of the reference
 
-See [X-Ego-CS](https://huggingface.co/datasets/wangyz1999/X-EGO-CS) and the [notice](../NOTICE). Row numbers are zero-based data rows of `clips.csv`, SHA-256 `a5485a683970cb03db021620a05cec960d67b59d12d9347dabf52dfc602e45ba`. This table is for reviewers only. Pending redistribution clearance, the draft builds the six silent crops directly from the authors' archive at a pinned revision. The build verifies the manifest and each source recording by SHA-256. Only the anonymous crops and the three files in `assets/` are copied into the final workspace. Evaluation runs offline. Do not redistribute the built image while permissions are pending.
+An [X-Ego-CS](https://huggingface.co/datasets/wangyz1999/X-EGO-CS) author confirmed that the data may be used in Vision's Last Exam. See [NOTICE](../NOTICE) for the paper and dataset citations, the exact dataset revision and the scope of permission. Public redistribution of the six excerpts remains unconfirmed. Please do not redistribute the clips or the built image while the request to ESL FACEIT Group is pending.
+
+The build prepares the six silent crops locally from the pinned archive. It verifies the manifest and each source recording by SHA-256. Only the anonymous crops and the three files in `assets/` are copied into the final workspace. Evaluation runs offline.
+
+The table below is for reviewers only. Row numbers are zero-based data rows of `clips.csv`, SHA-256 `a5485a683970cb03db021620a05cec960d67b59d12d9347dabf52dfc602e45ba`.
 
 | Stem | Manifest row | Inclusive original frames | video_offset_sec |
 |---|---:|---:|---:|

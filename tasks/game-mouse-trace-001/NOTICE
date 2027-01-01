@@ -1,9 +1,34 @@
-Game recordings and command records
+X-Ego-CS dataset and publications
 
-Adapted for research evaluation from X-Ego-CS by Yunzhe Wang, Soham Hans
-and Volkan Ustun. Source dataset and terms
+Dataset
+Yunzhe Wang, Soham Hans, and Volkan Ustun. X-Ego-CS [dataset].
+Hugging Face Datasets, wangyz1999/X-EGO-CS.
 https://huggingface.co/datasets/wangyz1999/X-EGO-CS
+Revision used to build this task: 509b250db97a134fa843ae370208a4c51677b380
+
+Original paper
+Yunzhe Wang, Soham Hans, and Volkan Ustun (2025).
+X-Ego: Acquiring Team-Level Tactical Situational Awareness via
+Cross-Egocentric Contrastive Video Representation Learning.
+arXiv:2510.19150. https://arxiv.org/abs/2510.19150
+
+Related work listed on the dataset card
+Yunzhe Wang, Soham Hans, and Volkan Ustun (2027).
+The Allocentric Shift: Multi-Ego Contrastive Perceptual Alignment
+from Coordinated Behavior. International Conference on Learning
+Representations (ICLR). https://hats-ict.github.io/allocentric-shift/
+
+Collection pipeline
 https://github.com/wangyz1999/multi-ego-cs
+
+Use in Vision's Last Exam and redistribution
+
+An X-Ego-CS author confirmed that the data may be used in Vision's Last
+Exam. Public redistribution of the six video excerpts remains unconfirmed.
+The request to ESL FACEIT Group is pending. No video files are included
+in this contribution. The build prepares the clips locally from the
+public dataset. Please do not redistribute the clips or the built image
+until the applicable rights are confirmed.
 
 The authors identify the annotations, manifests and pipeline code as MIT.
 The following license applies to those components only. Gameplay recorded
@@ -14,12 +39,8 @@ https://www.faceit.com/en/terms
 Video changes comprise cropping, trimming, removal of audio and metadata,
 and conversion to a constant display frame rate. Mouse command increments
 were accumulated and recentered at the start of each window. Aliases
-replace account identifiers. The authors and platforms do not endorse
-this evaluation. No license to redistribute the footage under MIT is
-claimed. This draft distributes no video files. Its build step reads
-the original public archive and prepares the clips locally. Requests
-to redistribute the clips are pending. Do not publish the footage or
-the built image without confirming the applicable rights.
+replace account identifiers. No endorsement by the authors or platforms
+is implied.
 
 MIT License
 
