@@ -107,4 +107,24 @@ The final parameter search used five development windows. These were the supplie
 
 In the second extra interval a results screen replaces driving at local F438. For development we use rows covering F18–401 so every motion filter ends before that cut. Its full 92-row diagnostic was 0.4186. None of these extra intervals is a scored task item. Performance varies substantially with lighting and maneuver type. The displays in dark scenes can remain bright while the left trigger is released.
 
-No independent frontier model or skilled player has attempted this exact drift exercise yet. A trial on a different shooting task cannot establish its difficulty.
+## Independent first attempt
+
+One fresh Codex CLI session ran `gpt-6.3-astra` with reasoning effort requested at `max`. It saw only the English instructions, both road videos and the calibration JSON. The solver could run code and view images inside a non-root Linux container. Its root filesystem was read-only, its only mount was the working directory and the only network interface was loopback. The host communicated with the model service. Web search was disabled. No project instructions or previous messages were inherited. There were no hints, scores or second attempts.
+
+The model ran 88 shell commands and viewed 63 images in 1,767.2 seconds. Two commands exited nonzero. The model submitted 92 pairs in the required format. See the [first submission](first_prediction.json) and the [environment, file hashes and scores](frontier.json).
+
+| Track | Level | Change | Intensity | Weighted score |
+| --- | ---: | ---: | ---: | ---: |
+| Steering | 0.8855 | 0.8283 | 0.8098 | 0.8466 |
+| Trigger balance | 0.9723 | 0.8323 | 0.7849 | 0.8765 |
+
+All six minima were met. The first answer scored **0.8615134, reward 1** on the single task and 0.8632651 on the second measurement. The model reported using vehicle rotation, angular acceleration, lamp timing, camera motion and apparent vehicle size. Its four largest steering errors fell in F420–443, where a barrier and spectators obscured part of the car. It predicted 0.008 against a displayed mean of 1.0 in F432–437. The largest trigger error was in F498–503, with a prediction of 0.9899 against 0.1.
+
+The first answer was scored after the session ended. The task inputs, verifier, reference labels and threshold were unchanged. To reproduce the primary score from the task root, run
+
+```bash
+logs="$(mktemp -d)"
+VLE_PRED_FILE="$PWD/authoring/first_prediction.json" VLE_LOG_DIR="$logs" bash tests/test.sh
+```
+
+The pass supports feasibility from the supplied images and calibration. It also means this trial does not demonstrate the model failure required for custom inverse methods in §2.1 of the design guide. No skilled-player trial is available.
