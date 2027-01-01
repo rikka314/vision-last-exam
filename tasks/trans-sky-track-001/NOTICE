@@ -1,7 +1,7 @@
-Research draft. Camera images and star catalogue files are not bundled.
+Camera images and star catalogue files are not bundled.
 The build retrieves the original sources and generates local research inputs.
-Requests to GMN and CDS are pending. Do not publish the generated images,
-star extract or container images containing them until rights are confirmed.
+Do not publish the generated clips, star extract or container images containing
+them until the respective redistribution terms are confirmed.
 Keep this notice with the task, outside the solver's working directory.
 The notices below apply separately to each source. The repository's MIT
 license covers code and documentation and does not relicense these assets.
@@ -27,9 +27,14 @@ were removed. All three silent clips show 1280 × 688 grayscale frames at
 The station pages allow attributed viewing, scientific verification and
 non-commercial educational use. They direct requests for redistribution,
 broadcast or commercial use to the operator or GMN. GMN's open data license
-does not cover camera imagery. No permission for redistribution of these
-excerpts has been recorded. Obtain and insert the agreed terms before release.
+does not cover camera imagery.
 https://globalmeteornetwork.org/contact/
+
+On 1 January 2027, GMN relayed the operator's permission to use the footage
+for the requested research. The request covered 44 frames from DE0004 and
+DE0005. The reply did not specify which stations it covered or explicitly
+authorize public redistribution of the clips. Clarification has been
+requested on both points and on preferred attribution.
 
 2. Aircraft positions
 

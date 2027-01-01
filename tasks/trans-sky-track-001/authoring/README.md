@@ -4,7 +4,7 @@ This directory is for reviewers. Only the five data files and the track attribut
 
 ## Build the research inputs
 
-Only the ODbL position table and its attribution ship in Git. At build time a separate stage fetches two published GMN timelapses and a pinned d3-celestial catalogue, verifies all three SHA-256 digests and produces the clips and CSV. The original downloads, extraction program and site identifiers are excluded from the final working directory. The source sites must be reachable during a fresh build. No evaluation network is necessary. Do not redistribute the resulting media or images pending the replies described in [NOTICE](../NOTICE).
+Only the ODbL position table and its attribution ship in Git. At build time a separate stage fetches two published GMN timelapses and a pinned d3-celestial catalogue, verifies all three SHA-256 digests and produces the clips and CSV. The original downloads, extraction program and site identifiers are excluded from the final working directory. The source sites must be reachable during a fresh build. No evaluation network is necessary. See [NOTICE](../NOTICE) for the research permission relayed by GMN. Keep the clips, star extract and built images out of public releases until redistribution terms are confirmed.
 
 For the optional local checks below, run these commands from this task directory. They place a private copy of the problem inputs in a temporary directory outside Git.
 
